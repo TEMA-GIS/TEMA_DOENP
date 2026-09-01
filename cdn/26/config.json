@@ -1853,7 +1853,65 @@
     "widget_46": {
       "uri": "widgets/arcgis/basemap-gallery/",
       "version": "1.18.0",
-      "config": {},
+      "config": {
+        "basemapsType": "CUSTOM",
+        "customBasemaps": [
+          {
+            "id": "85749260-a606-11f1-b81d-b37599b4fd28-basemap-url",
+            "title": "World Street",
+            "layerUrls": [
+              "https://services.arcgisonline.com/arcgis/rest/services/World_Street_Map/MapServer"
+            ],
+            "thumbnail": {
+              "url": "${appResourceUrl}/images/widget_46/1788268172448.png",
+              "originalUrl": "${appResourceUrl}/images/widget_46/1788268172448.png",
+              "fileName": "1788268172448.png",
+              "originalName": "Wstreet.png",
+              "imgSourceType": "BY_UPLOAD",
+              "fileFormat": "image/png",
+              "originalId": "1788268172448",
+              "originalWidth": 251,
+              "originalHeight": 170
+            }
+          },
+          {
+            "id": "a45a9350-a606-11f1-b81d-b37599b4fd28-basemap-url",
+            "title": "World Topo",
+            "layerUrls": [
+              "https://services.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer"
+            ],
+            "thumbnail": {
+              "url": "${appResourceUrl}/images/widget_46/1788268191167.png",
+              "originalUrl": "${appResourceUrl}/images/widget_46/1788268191167.png",
+              "fileName": "1788268191167.png",
+              "originalName": "Wtopo.png",
+              "imgSourceType": "BY_UPLOAD",
+              "fileFormat": "image/png",
+              "originalId": "1788268191167",
+              "originalWidth": 247,
+              "originalHeight": 171
+            }
+          },
+          {
+            "id": "b6098d90-a606-11f1-b81d-b37599b4fd28-basemap-url",
+            "title": "World Imagery",
+            "layerUrls": [
+              "https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer"
+            ],
+            "thumbnail": {
+              "url": "${appResourceUrl}/images/widget_46/1788268199317.png",
+              "originalUrl": "${appResourceUrl}/images/widget_46/1788268199317.png",
+              "fileName": "1788268199317.png",
+              "originalName": "Wimagery.png",
+              "imgSourceType": "BY_UPLOAD",
+              "fileFormat": "image/png",
+              "originalId": "1788268199317",
+              "originalWidth": 262,
+              "originalHeight": 173
+            }
+          }
+        ]
+      },
       "id": "widget_46",
       "useMapWidgetIds": [
         "widget_23"
@@ -3625,7 +3683,7 @@
     "backgroundColor": "var(--primary-700)"
   },
   "useAutoSortInFixedLayout": true,
-  "publishTimestamp": 1787164439283,
+  "publishTimestamp": 1788268387347,
   "attributes": {
     "portalUrl": "https://tnema.maps.arcgis.com",
     "favicon": {
@@ -3646,7 +3704,7 @@
     "type": "Web Experience",
     "thumbnail": "thumbnail/thumbnail1773768682570.png"
   },
-  "timestamp": 1787164425390,
+  "timestamp": 1788268332935,
   "sharedThemeVariables": {
     "header": {},
     "body": {},
@@ -3665,7 +3723,7 @@
     }
   },
   "appStateConfig": {
-    "allowRestoreState": true
+    "allowRestoreState": false
   },
   "utilities": {
     "utility_1": {
